@@ -1,3 +1,4 @@
 name = "guangnianti-ai"
 main = "server/cf-worker.js"
 compatibility_date = "2026-12-03"
+keep_vars = true
