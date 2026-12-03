@@ -1,0 +1,8 @@
+﻿地区/分组,线路级别,支持协议,流量倍率,IP类型,适用套餐等级,解锁与适用场景,核验状态
+香港,全程IEPL专线,Shadowsocks(SS),X1,原生IP,全常规套餐,低延迟办公与流媒体(Netflix/Disney+/YouTube 4K),已核验
+台湾,全程IEPL专线,Shadowsocks(SS),X1,原生IP,全常规套餐,流媒体与动画疯等台区内容,已核验
+日本,全程IEPL专线,Shadowsocks(SS),X1,原生IP,全常规套餐,低延迟影音、ChatGPT、TikTok,已核验
+新加坡,全程IEPL专线,Shadowsocks(SS),X1,原生IP,全常规套餐,稳定办公、影音、ChatGPT、TikTok,已核验
+马来西亚,全程IEPL专线,Shadowsocks(SS),X1,原生IP,全常规套餐,东南亚业务与低负载备用节点,已核验
+美国,全程IEPL专线,Shadowsocks(SS),X1,原生IP,全常规套餐,ChatGPT、TikTok、美区流媒体(HBO/Netflix等),已核验
+独享私人专线(按需定制),IEPL专线+独立带宽,专属配置,独享500GB/月,独立公网IP,独享私人专线节点(¥680/月),外贸/跨境电商/远程桌面/视频会议/ChatGPT/Claude/Gemini,已核验

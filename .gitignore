@@ -1,0 +1,11 @@
+# 严禁上传任何密钥文件
+server/.env
+.env
+*.env
+
+# 忽略体积过大的可执行文件与临时日志
+server/cloudflared.exe
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
